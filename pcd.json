@@ -1,7 +1,7 @@
 {
-  "name": "Dictionarry Database",
+  "name": "Profilarr German Database",
   "version": "2.0.0",
-  "description": "Official Dictionarry Database",
+  "description": "German database based on Dictionarry-Hub",
   "arr_types": [
     "radarr",
     "sonarr"
@@ -11,14 +11,14 @@
   },
   "authors": [
     {
-      "name": "Dictionarry Team"
+      "name": "DarkIceXD"
     }
   ],
   "license": "MIT",
-  "repository": "https://github.com/dictionarry-hub/db",
+  "repository": "https://github.com/DarkIceXD/Profilarr-database-german",
   "links": {
     "homepage": "https://dictionarry.dev",
-    "issues": "https://github.com/dictionarry-hub/db/issues"
+    "issues": "https://github.com/DarkIceXD/Profilarr-database-german/issues"
   },
   "profilarr": {
     "minimum_version": "2.0.0"
